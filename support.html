@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaySprout — Support</title>
+<meta name="description" content="Support for SaySprout, the voice-controlled word game for young children.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root{
+    --bg:#fbfaf6; --surface:#ffffff; --ink:#20211f; --muted:#5d6360;
+    --accent:#1f7a63; --accent-soft:#e6f2ee; --rule:#e3e1d8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14161a; --surface:#1b1e23; --ink:#e9eae7; --muted:#a2aaa6;
+      --accent:#6fd3b4; --accent-soft:#16302a; --rule:#2b2f35;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding:2.5rem 1.25rem 4rem;
+  }
+  main{max-width:44rem;margin:0 auto}
+  header{border-bottom:1px solid var(--rule);padding-bottom:1.5rem;margin-bottom:2rem}
+  .brand{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 .4rem}
+  h1{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.2;margin:0 0 .5rem;letter-spacing:-.01em}
+  .meta{color:var(--muted);font-size:.9rem;margin:0}
+  h2{font-size:1.15rem;margin:2.5rem 0 .6rem;letter-spacing:-.005em}
+  h3{font-size:1rem;margin:1.5rem 0 .4rem}
+  p,li{color:var(--ink)}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.25rem}
+  li{margin:0 0 .45rem}
+  a{color:var(--accent)}
+  .callout{
+    background:var(--accent-soft); border:1px solid var(--rule); border-radius:14px;
+    padding:1.1rem 1.25rem; margin:0 0 2rem;
+  }
+  .callout p:last-child{margin-bottom:0}
+  .callout strong{font-weight:700}
+  .card{
+    background:var(--surface); border:1px solid var(--rule); border-radius:14px;
+    padding:1.1rem 1.25rem; margin:0 0 1.25rem;
+  }
+  .card p:last-child,.card ul:last-child{margin-bottom:0}
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 1.25rem}
+  table{border-collapse:collapse;width:100%;min-width:32rem;font-size:.94rem}
+  th,td{text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--rule);vertical-align:top}
+  th{font-weight:700;color:var(--muted);font-size:.82rem;text-transform:uppercase;letter-spacing:.05em}
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;
+    background:var(--accent-soft);padding:.1em .35em;border-radius:5px;
+  }
+  footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--rule);color:var(--muted);font-size:.88rem}
+  .placeholder{background:#ffe9a8;color:#5a4300;padding:.05em .35em;border-radius:4px;font-weight:600}
+  @media (prefers-color-scheme: dark){.placeholder{background:#4a3c10;color:#ffe9a8}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="brand">SaySprout</p>
+  <h1>Support</h1>
+  <p class="meta">A voice-controlled word game for young children. Your child says a word out loud, and Pip the dinosaur moves.</p>
+</header>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:eldenkamfei@gmail.com">eldenkamfei@gmail.com</a> and a real person (the developer) will reply. Please include your device model and what you saw — the app can also send this automatically from Grown-up settings &rarr; Send feedback.</p>
+
+<h2>Common questions</h2>
+
+<h3>The game asks for microphone permission — why?</h3>
+<p>Your child's voice is the controller: the app listens for the practice words and for loudness. Speech recognition runs entirely on the device. Nothing is recorded, nothing is uploaded. If you declined the permission, you can enable it in iOS Settings &rarr; SaySprout &rarr; Microphone &amp; Speech Recognition — the app shows a red "Pip can't hear!" banner while it is off.</p>
+
+<h3>It isn't hearing my child</h3>
+<p>Open the gear icon &rarr; Grown-up settings &rarr; Voice &rarr; <strong>Mic Check &amp; Calibrate</strong>. Talk and watch the bar move — that proves the microphone works — then run the short calibration so the games are tuned to your child's real voice in your real room. Turning on "Accept close attempts" also helps the youngest voices.</p>
+
+<h3>Can my child play by tapping instead of speaking?</h3>
+<p>Speaking is the default and tapping never skips it. If voice can't run (no permission, or on-device recognition unavailable), tap buttons appear automatically so nobody is stuck. A grown-up can also allow tapping any time: Grown-up settings &rarr; turn off "Voice only".</p>
+
+<h2>Privacy</h2>
+<p>SaySprout collects nothing. Read the full policy at <a href="./privacy.html">the privacy page</a> — it is the same text shown inside the app.</p>
+</main>
+</body>
+</html>
