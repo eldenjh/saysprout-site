@@ -59,6 +59,10 @@
   .placeholder{background:#ffe9a8;color:#5a4300;padding:.05em .35em;border-radius:4px;font-weight:600}
   @media (prefers-color-scheme: dark){.placeholder{background:#4a3c10;color:#ffe9a8}}
 </style>
+<script>
+// Anonymous pageview count: site + path + day only. No cookies, no IP, no identifiers.
+try{fetch("https://site-stats.kidwatch.workers.dev/hit?s=saysprout&p="+encodeURIComponent(location.pathname)+"&r="+encodeURIComponent(document.referrer),{mode:"no-cors",keepalive:true}).catch(function(){})}catch(e){}
+</script>
 </head>
 <body>
 <main>

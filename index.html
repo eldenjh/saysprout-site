@@ -40,6 +40,10 @@ a{color:var(--accent)}
 .card p{margin:0;color:var(--muted);font-size:.95rem}
 footer{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--rule);color:var(--muted);font-size:.88rem}
 </style>
+<script>
+// Anonymous pageview count: site + path + day only. No cookies, no IP, no identifiers.
+try{fetch("https://site-stats.kidwatch.workers.dev/hit?s=saysprout&p="+encodeURIComponent(location.pathname)+"&r="+encodeURIComponent(document.referrer),{mode:"no-cors",keepalive:true}).catch(function(){})}catch(e){}
+</script>
 </head>
 <body>
 <main>
